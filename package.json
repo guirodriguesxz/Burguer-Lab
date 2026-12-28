@@ -16,5 +16,9 @@
     "build": "npm run build:web && npm run build:api",
     "test": "npm test -w @burger-lab/api && npm run test:int -w @burger-lab/api",
     "test:e2e": "npm test -w @burger-lab/e2e"
+  },
+  "overrides": {
+    "deepmerge-ts": "^8.0.0",
+    "effect": "^3.22.1"
   }
 }
